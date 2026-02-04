@@ -1,0 +1,74 @@
+<page>
+    <title>Main Road Driving School - India</title>
+    <slug>main</slug>
+    <menuName>Home</menuName>
+    <description>Best Driving School in City. Learning License and Driving License Assistance.</description>
+    <content>
+        <![CDATA[
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: url('art/img/slide1.jpg')">
+                <div class="slide-content">
+                    <h1>Confidence on Indian Roads</h1>
+                    <p>Professional car driving training. Clear your RTO Driving Test on the first attempt.</p>
+                    <a href="about" class="btn">Start Training</a>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="slide" style="background-image: url('art/img/slide2.jpg')">
+                <div class="slide-content">
+                    <h1>Online Theory Classes</h1>
+                    <p>Learn Traffic Rules and Road Signs from home with our mobile app.</p>
+                    <a href="blog" class="btn">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" style="background-image: url('art/img/slide3.jpg')">
+                <div class="slide-content">
+                    <h1>0% EMI Available</h1>
+                    <p>Pay as you learn. First installment only ₹2000, rest during the course.</p>
+                    <a href="contacts" class="btn">Enroll Now</a>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="slider-dots"></div>
+        </div>
+        
+        <div class="features">
+            <div class="feature-card">
+                <h3>🚗 Modern Fleet</h3>
+                <p>Training on new hatchbacks and sedans (Maruti Swift, Honda City) with manual and automatic transmission.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎓 Verified Instructors</h3>
+                <p>Our trainers are RTO certified with over 10 years of experience on Indian roads.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🕒 Flexible Timings</h3>
+                <p>Morning 6 AM to Evening 9 PM batches available. Weekend classes for working professionals.</p>
+            </div>
+        </div>
+
+        <div class="blog-post" style="margin-top: 60px;">
+            <h2>How to Clear RTO Driving Test in First Attempt?</h2>
+            <p>The driving test for a permanent license is a big day. But 80% of success depends not on luck, but on proper preparation. Here are some proven tips from our instructors:</p>
+            
+            <h3>1. Don't Memorize, Understand</h3>
+            <p>Traffic rules are about logic, not just signs. Why should you give way here? Why is this U-turn prohibited? Understand the 'Why' behind every rule.</p>
+            
+            <h3>2. Practice "The 8" and "H" Tracks</h3>
+            <p>Depending on your state, you might face the "8-shape" track or "H-track" parking test. Practice these specific maneuvers until they are muscle memory. If you are nervous about reverse parking, take extra classes.</p>
+            
+            <h3>3. Keep Calm & Drive On</h3>
+            <p>The biggest mistake is panic. Stalled the car? No problem. Calmly restart and verify mirrors before moving. The Inspector checks your safety awareness, not just your speed.</p>
+            
+            <blockquote>
+                "Driving in India is 50% skill and 50% patience. Keeping a cool head is more important than fast reflexes."
+            </blockquote>
+        </div>
+        ]]>
+    </content>
+</page>

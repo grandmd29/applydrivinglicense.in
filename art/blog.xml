@@ -1,0 +1,17 @@
+<page>
+    <title>Blog - Main Road Driving School</title>
+    <slug>blog</slug>
+    <menuName>Blog</menuName>
+    <description>Useful articles and news about driving rules and exams.</description>
+    <content>
+        <![CDATA[
+        <h1>Driving School Blog</h1>
+        <p>News, tips, and changes in traffic rules.</p>
+        
+        <!-- Container for posts list (filled dynamically via script.js) -->
+        <div id="blog-posts-container" class="blog-list">
+            <div class="loading">Loading articles...</div>
+        </div>
+        ]]>
+    </content>
+</page>

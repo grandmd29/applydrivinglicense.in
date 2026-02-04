@@ -1,0 +1,22 @@
+<menu>
+    <item>
+        <slug></slug>
+        <title>Home</title>
+    </item>
+    <item>
+        <slug>about</slug>
+        <title>About Us</title>
+    </item>
+    <item>
+        <slug>contacts</slug>
+        <title>Contacts</title>
+    </item>
+    <item>
+        <slug>policy</slug>
+        <title>Policy</title>
+    </item>
+    <item>
+        <slug>blog</slug>
+        <title>Blog</title>
+    </item>
+</menu>

@@ -1,0 +1,20 @@
+<page>
+    <title>About Us - Main Road Driving School</title>
+    <slug>about</slug>
+    <menuName>About Us</menuName>
+    <description>Information about our driving school and training process.</description>
+    <content>
+        <![CDATA[
+            <h2>Why Choose Us?</h2>
+            <p>We have been operating since 2010 and have successfully trained over 5000 drivers. Our mission is not just to help you pass the exam, but to teach you safe driving in real city conditions.</p>
+            
+            <h3>Our Advantages</h3>
+            <ul>
+                <li>Private Driving Track (RTO compliant)</li>
+                <li>0% Interest EMI Options</li>
+                <li>Assistance with RTO paperwork</li>
+                <li>Online Theory Classes</li>
+            </ul>
+        ]]>
+    </content>
+</page>

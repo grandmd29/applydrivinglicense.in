@@ -1,0 +1,11 @@
+{
+    "name": "apply-driving-license-india",
+    "version": "1.0.0",
+    "description": "Driving School Website Localization",
+    "scripts": {
+        "build": "node generate-manifest.js",
+        "build-manifest": "node generate-manifest.js"
+    },
+    "author": "",
+    "license": "ISC"
+}

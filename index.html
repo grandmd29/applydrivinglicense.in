@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Main Road Driving School - Apply Driving License</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <script>
+        // Dynamically set base URL to the project root (where index.html is)
+        // This ensures assets (script.js, css) load correctly even if we emulate sub-paths (clean URLs)
+        var base = window.location.protocol + '//' + window.location.host + window.location.pathname;
+        // Remove filename if present (e.g. index.html)
+        if (base.split('/').pop().indexOf('.') > -1) {
+            base = base.substring(0, base.lastIndexOf('/') + 1);
+        } else if (!base.endsWith('/')) {
+            base += '/';
+        }
+        document.write('<base href="' + base + '" />');
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="slider.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="icon">🚦</span>
+                <span class="text">Main Road Driving School</span>
+            </div>
+            <nav id="main-nav">
+                <!-- Navigation will be populated by JS -->
+            </nav>
+            <div class="mobile-menu-toggle">
+
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <!-- Content will be loaded here -->
+        <div class="loading">Loading...</div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h4>About Us</h4>
+                <p>Licensed Driving School. Training drivers since 2010.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contacts</h4>
+                <p>+91 98765 43210</p>
+                <p>info@mainroad-india.in</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">VK</a>
+                    <a href="#">Telegram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Main Road Driving School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

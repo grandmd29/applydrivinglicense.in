@@ -1,0 +1,31 @@
+<page>
+    <title>Privacy Policy - Main Road Driving School</title>
+    <slug>policy</slug>
+    <menuName>Policy</menuName>
+    <description>Privacy Policy and Personal Data Processing.</description>
+    <content>
+        <![CDATA[
+            <h1>Privacy Policy</h1>
+            <p><strong>1. General Provisions</strong></p>
+            <p>This privacy policy sets out how distinct personal data is processed. We respect your privacy and are committed to protecting your personal data.</p>
+            
+            <p><strong>2. What Data We Collect</strong></p>
+            <p>We may collect the following information when you enroll or contact us:</p>
+            <ul>
+                <li>Name and Surname;</li>
+                <li>Phone number;</li>
+                <li>Email address.</li>
+            </ul>
+            
+            <p><strong>3. How We Use Your Data</strong></p>
+            <p>We use your data exclusively to:</p>
+            <ul>
+                <li>Contact you regarding training schedules;</li>
+                <li>Process your enrollment documentation for RTO;</li>
+                <li>Improve our services.</li>
+            </ul>
+            
+            <p>We do not share your personal data with third parties unless required by law.</p>
+        ]]>
+    </content>
+</page>

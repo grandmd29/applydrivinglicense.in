@@ -1,0 +1,45 @@
+<page>
+    <title>Traffic Rules 2024 - Blog</title>
+    <slug>posts/pdd-changes-2024</slug>
+    <menuName>Blog</menuName>
+    <date>15.01.2024</date>
+    <description>New Motor Vehicles Act Updates 2024. Fines and rules for Indian drivers.</description>
+    <content>
+        <![CDATA[
+            <h1>New Traffic Rules & Fines 2024: What Changed?</h1>
+            <p class="date">15.01.2024</p>
+            <div class="post-body">
+                <p>The Ministry of Road Transport and Highways (MoRTH) continues to update the Motor Vehicles Act to improve road safety in India. 2024 brings stricter penalties and digital enforcement.</p>
+
+                <h2>Key Changes</h2>
+                
+                <h3>1. Higher Fines for Common Offenses</h3>
+                <ul>
+                    <li><strong>Driving without License:</strong> Fine increased to ₹5,000.</li>
+                    <li><strong>Overspeeding:</strong> ₹1,000 to ₹2,000.</li>
+                    <li><strong>Drunk Driving:</strong> ₹10,000 and/or imprisonment.</li>
+                    <li><strong>Not wearing seatbelt/helmet:</strong> ₹1,000 + License suspension for 3 months.</li>
+                </ul>
+
+                <h3>2. Digital Challans & Cameras</h3>
+                <p>Most cities (Delhi, Mumbai, Bangalore) now use AI-enabled cameras. You won't be stopped by a cop; the challan (fine) will be sent directly to your mobile number linked to the vehicle.</p>
+                <p>Check your pending challans regularly on the Parivahan website.</p>
+
+                <h3>3. Blocking the Way of Emergency Vehicles</h3>
+                <p>A new strict rule imposes a fine of ₹10,000 for blocking ambulances or fire trucks.</p>
+
+                <h3>4. Juveniles Driving</h3>
+                <p>If a minor is caught driving:</p>
+                <ul>
+                    <li>Fine of ₹25,000 on the guardian/owner.</li>
+                    <li>Vehicle registration cancelled for 1 year.</li>
+                    <li>The minor will be ineligible for a license until age 25.</li>
+                </ul>
+
+                <div style="background: #eee; padding: 20px; border-left: 5px solid #F4D03F; margin: 20px 0;">
+                    <p><strong>Tip:</strong> Keep your documents (DL, RC, Insurance, PUC) in the <strong>mParivahan</strong> or <strong>DigiLocker</strong> app. They are legally valid equivalents to physical documents.</p>
+                </div>
+            </div>
+        ]]>
+    </content>
+</page>
